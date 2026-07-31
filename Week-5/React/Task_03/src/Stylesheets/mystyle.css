@@ -1,0 +1,9 @@
+.score-card {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.details {
+  display: inline-block;
+  text-align: left;
+}

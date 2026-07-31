@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+}
+
+.column {
+  width: 280px;
+  min-height: 350px;
+  padding: 0 45px;
+  border-right: 5px solid green;
+}
+
+.last {
+  border-right: none;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  margin-top: 25px;
+}
+
+h3 {
+  margin-top: 25px;
+}
+
+p {
+  margin-bottom: 30px;
+}
